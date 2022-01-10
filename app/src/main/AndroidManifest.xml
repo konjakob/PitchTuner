@@ -10,7 +10,7 @@
         android:label="@string/app_name"
         android:supportsRtl="true"
         android:theme="@style/AppTheme">
-        <activity android:name=".MainActivity"> <!-- android:configChanges="screenLayout|orientation|screenSize"-->
+        <activity android:name=".MainActivity" android:exported="true"> <!-- android:configChanges="screenLayout|orientation|screenSize"-->
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
@@ -20,7 +20,8 @@
 
         <activity
             android:name=".UserSettingActivity"
-            android:label="Settings">
+            android:label="Settings"
+            android:exported="false">
         </activity>
 
     </application>

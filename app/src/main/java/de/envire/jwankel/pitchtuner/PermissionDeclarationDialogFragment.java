@@ -1,14 +1,14 @@
 package de.envire.jwankel.pitchtuner;
 import android.app.Dialog;
+import android.app.Fragment;
 import android.os.Bundle;
-import android.support.v4.app.ActivityCompat;
-import android.support.v4.app.DialogFragment;
-import android.support.v4.app.Fragment;
-
+import android.app.DialogFragment;
 import android.Manifest;
 import android.app.AlertDialog;
 import android.content.DialogInterface;
-import android.support.annotation.NonNull;
+import androidx.annotation.NonNull;
+import androidx.core.app.ActivityCompat;
+
 import android.widget.Toast;
 
 public class PermissionDeclarationDialogFragment extends DialogFragment {
@@ -31,7 +31,7 @@ public class PermissionDeclarationDialogFragment extends DialogFragment {
                         new DialogInterface.OnClickListener() {
                             @Override
                             public void onClick(DialogInterface dialog, int which) {
-                                Toast.makeText(getContext(), R.string.audio_unavailable, Toast.LENGTH_SHORT).show();
+                                Toast.makeText(getActivity(), R.string.audio_unavailable, Toast.LENGTH_SHORT).show();
                             }
                         })
                 .create();

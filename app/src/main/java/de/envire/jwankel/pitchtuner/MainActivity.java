@@ -12,9 +12,9 @@ import android.os.Handler;
 import android.os.Looper;
 import android.os.Message;
 import android.preference.PreferenceManager;
-import android.support.v4.app.ActivityCompat;
-import android.support.v4.content.ContextCompat;
-import android.support.v7.app.AppCompatActivity;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.app.ActivityCompat;
+import androidx.core.content.ContextCompat;
 import android.os.Bundle;
 import android.util.DisplayMetrics;
 import android.util.SparseArray;
@@ -137,7 +137,7 @@ public class MainActivity extends AppCompatActivity {
                 // Show an explanation to the user *asynchronously* -- don't block
                 // this thread waiting for the user's response! After the user
                 // sees the explanation, try again to request the permission.
-                new PermissionDeclarationDialogFragment().show(getSupportFragmentManager(), "dialog");
+                new PermissionDeclarationDialogFragment().show(getFragmentManager(), "dialog");
                 return;
             } else {
                 // No explanation needed; request the permission

@@ -18,4 +18,6 @@
     <string name="third_ring_desc">Über diesem Wert wird der dritte Ring angezeigt.</string>
     <string name="audio_unavailable">Es kann nicht auf das Mikrofon zugegriffen werden.</string>
     <string name="need_permission_audio">Zugriff auf das Mikofon ist notwending, damit die Tonhöhe berechnet werden kan</string>
+    <string name="de_h">h</string>
+    <string name="de_bb">b</string>
 </resources>

@@ -13,7 +13,8 @@
     <string name="de_gis" translatable="false">g#</string>
     <string name="de_a" translatable="false">a</string>
     <string name="de_ais" translatable="false">a#</string>
-    <string name="de_h" translatable="false">h</string>
+    <string name="de_h">b</string>
+    <string name="de_bb">b♭</string>
     <string name="general_settings">General Settings</string>
     <string name="note_system">Note System</string>
     <string name="note_system_desc">Choose the names of the notes</string>
@@ -31,33 +32,33 @@
     <string name="fourth_ring_desc">Above this value the fourth ring is shown, and below the green filled circle.</string>
 
     <string-array name="notes_de_sharp" translatable="false">
-        <item>c</item>
-        <item>c#</item>
-        <item>d</item>
-        <item>d#</item>
-        <item>e</item>
-        <item>f</item>
-        <item>f#</item>
-        <item>g</item>
-        <item>g#</item>
-        <item>a</item>
-        <item>a#</item>
-        <item>h</item>
+        <item>@string/de_c</item>
+        <item>@string/de_cis</item>
+        <item>@string/de_d</item>
+        <item>@string/de_dis</item>
+        <item>@string/de_e</item>
+        <item>@string/de_f</item>
+        <item>@string/de_fis</item>
+        <item>@string/de_g</item>
+        <item>@string/de_gis</item>
+        <item>@string/de_a</item>
+        <item>@string/de_ais</item>
+        <item>@string/de_h</item>
     </string-array>
 
     <string-array name="notes_de_flat" translatable="false">
-        <item>c</item>
+        <item>@string/de_c</item>
         <item>d♭</item>
-        <item>d</item>
+        <item>@string/de_d</item>
         <item>e♭</item>
-        <item>e</item>
-        <item>f</item>
+        <item>@string/de_e</item>
+        <item>@string/de_f</item>
         <item>g♭</item>
-        <item>g</item>
+        <item>@string/de_g</item>
         <item>a♭</item>
-        <item>a</item>
-        <item>b</item>
-        <item>h</item>
+        <item>@string/de_a</item>
+        <item>@string/de_bb</item>
+        <item>@string/de_h</item>
     </string-array>
 
     <string-array name="notes_fr_sharp"  translatable="false">
@@ -89,6 +90,5 @@
         <item>Si♭</item>
         <item>Si</item>
     </string-array>
-
 
 </resources>
